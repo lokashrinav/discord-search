@@ -1,0 +1,25 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Data directory (runtime data)
+data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Compiled objects
+*.o
+*.obj
+*.exe
+
+# vcpkg
+vcpkg_installed/
+
+# Environment (API keys - never commit!)
+.env
+config.env
+
